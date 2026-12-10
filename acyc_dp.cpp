@@ -1,5 +1,5 @@
 // Dynamic programme for the number of admissible sequences s of length m whose graph H(s)
-// (rows r_a, columns c_b, edges r_{a_k} c_{b_k}) contains no cycle (Section 6.3 of the paper),
+// (rows r_a, columns c_b, edges r_{a_k} c_{b_k}) contains no cycle (Section 6.1 of the paper),
 // optionally with the restriction that the value x occurs at most once among the a_k.
 // state = (mu, nu, pairing of the vertices of degree one that are the two ends of the same path).
 // Counts are accumulated as long double (about 18 significant digits; only quotients are used);

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extracts the numbers used in Section 6 of the paper from the data set
+"""Extracts the numbers used in Section 7 of the paper from the data set
 
     M. Moriyama, Endpoint-resolved counts of graceful permutations of paths,
     n = 5 to 71, Zenodo, 2026, doi:10.5281/zenodo.23801688  (CC BY 4.0),

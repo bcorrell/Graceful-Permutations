@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Brute-force checks for the acyclic refinement (Section 6.3 of the paper).
+"""Brute-force checks for the acyclic refinement (Sections 6.1 and 7.2 of the paper).
 
 For a sequence s = (a_1,...,a_m) with b_k = k+1-a_k let H(s) be the bipartite
 graph whose vertices are the "rows" 1,2,... and the "columns" 1,2,... and whose

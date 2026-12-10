@@ -35,17 +35,17 @@ print("check c*(k) = 1 + floor(sqrt(k-1)) for k <= 60:",
 print("check N(m) <= Pi(m):", all(N[m] <= Pi(m) for m in N))
 print("check G(n) <= 2 N(n-1) for 2 <= n <= 59:", all(G[n] <= 2 * N[n - 1] for n in range(2, 60)))
 print("check G(n) <= 2 Pi(n-1) for 2 <= n <= 59:", all(G[n] <= 2 * Pi(n - 1) for n in range(2, 60)))
-print("check G(n) <= exp(2 sqrt n) sqrt(n!):",
-      all(math.log(G[n]) <= 2 * math.sqrt(n) + 0.5 * math.lgamma(n + 1) for n in range(1, 60)))
+print("check G(n) <= exp(sqrt n) sqrt(n!):",
+      all(math.log(G[n]) <= math.sqrt(n) + 0.5 * math.lgamma(n + 1) for n in range(1, 60)))
 
 print()
-print(" n   log G(n)   log 2N(n-1)  log 2Pi(n-1)  log(2N/G)  log(2N/G)/sqrt(n)  0.5*log n!+2sqrt n")
+print(" n   log G(n)   log 2N(n-1)  log 2Pi(n-1)  log(2N/G)  log(2N/G)/sqrt(n)  0.5*log n!+sqrt n")
 for n in range(4, 60, 5):
     lg = math.log(G[n])
     ln = math.log(2 * N[n - 1])
     lp = math.log(2 * Pi(n - 1))
     print(f"{n:3d} {lg:10.3f} {ln:12.3f} {lp:12.3f} {ln - lg:10.3f} {(ln - lg) / math.sqrt(n):12.4f} "
-          f"{0.5 * math.lgamma(n + 1) + 2 * math.sqrt(n):14.3f}")
+          f"{0.5 * math.lgamma(n + 1) + math.sqrt(n):14.3f}")
 
 # growth ratios, smoothed over a window of 4 (period-4 oscillation)
 print()

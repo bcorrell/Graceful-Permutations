@@ -2,7 +2,7 @@
 """Exact version (Python integers) of acyc_dp.cpp.
 
 Acyc_x(m) = number of sequences s in A_m({x}, {}) for which the graph H(s) (rows r_a, columns c_b,
-edges r_{a_k} c_{b_k}) contains no cycle; x = 0 means no restriction.  By the lemma of Section 6.3,
+edges r_{a_k} c_{b_k}) contains no cycle; x = 0 means no restriction.  By the lemma of Section 6.1,
 G(n;x) <= Acyc_x(n-1) and G(n) <= 2 Acyc_0(n-1).
 
 usage: python3 acyc_dp.py M x [x ...]
