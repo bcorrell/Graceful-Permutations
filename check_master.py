@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exhaustive check of the master inequality (Proposition 3 of the paper).
+"""Exhaustive check of the main inequality (Proposition 3 of the paper).
 
 For every admissible sequence s of length j <= JMAX (enumerated through the
 reachable pairs of multiplicity profiles), for all sets R, C of rows / columns
