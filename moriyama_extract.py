@@ -14,7 +14,7 @@ Writes  G_60_71_moriyama.txt  (lines "n G(n)", 60 <= n <= 71)  and
                                permutations of [n] with first entry x)
 into OUTDIR (default: the directory of this script), and prints some checks:
 agreement with b006967.txt for n <= 59, the end-entry inequalities of
-Gvozdjak (Proposition 4 of the paper) for all pairs of end entries that
+Gvozdjak (Proposition 7 of the paper) for all pairs of end entries that
 occur, and the numbers B(n) of bipartite graceful permutations.
 
 The data set labels the entries 0, ..., n-1; the paper uses 1, ..., n.
